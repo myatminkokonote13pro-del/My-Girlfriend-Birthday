@@ -1,0 +1,205 @@
+ @import url('https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Quicksand:wght@400;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #ffeef2; /* မိန်းကလေးကြိုက် ပန်းရောင် နူးညံ့တဲ့ နောက်ခံ */
+    font-family: 'Quicksand', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Surprise Box Main Container */
+.surprise-container {
+    background-color: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 40px rgba(255, 182, 193, 0.4);
+    position: relative;
+    overflow: hidden;
+    width: 750px;
+    max-width: 95%;
+    height: 480px;
+    display: flex;
+}
+
+/* ဘယ်ဘက် ဓာတ်ပုံခြမ်း */
+.photo-side {
+    width: 50%;
+    height: 100%;
+    background-color: #fff0f3;
+}
+
+.girl-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ညာဘက် မွေးနေ့ဆုတောင်းစာခြမ်း */
+.letter-side {
+    width: 50%;
+    height: 100%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.letter-content h2 {
+    color: #d63384; /* Sweet Pink Color */
+    font-size: 1.6rem;
+    margin-bottom: 15px;
+}
+
+.sweet-text {
+    font-family: 'Courier Prime', monospace; /* ပုံစံ 1000003958.jpg ထဲကလို စာရိုက်စက်စာလုံးစတိုင် */
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #4a4a4a;
+    margin-bottom: 25px;
+}
+
+.love-footer span {
+    font-size: 0.85rem;
+    color: #999999;
+}
+
+.love-footer h3 {
+    color: #ff4d6d;
+    margin-top: 3px;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: #ffb3c1;
+    font-size: 0.8rem;
+    cursor: pointer;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.close-btn:hover {
+    color: #ff4d6d;
+}
+
+/* ----------------------------------------------------
+   FIRST PAGE / BOX COVER (ပထမဆုံးမြင်ရမည့် ပန်းရောင်စာမျက်နှာ)
+   ---------------------------------------------------- */
+.box-cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #f7d6d8; /* 💡 ပုံစံ ၁ ထဲကအတိုင်း ကွက်တိ Pastel Pink ရောင် */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    transition: transform 0.8s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.cover-content {
+    text-align: center;
+    color: #4a4a4a;
+}
+
+/* 🐻‍❄️ ချစ်စရာ ကာတွန်းရုပ် လှုပ်လှုပ်ရွရွ Animation အပိုင်း */
+.animated-bear {
+    display: inline-block;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+    /* 💡 ပုံစံ ၁ ထဲကလို တုန်တုန်ရီရီ ချစ်စရာလှုပ်နေအောင် လုပ်ထားတယ် */
+    animation: bearFloat 2.5s ease-in-out infinite, bearWiggle 1.5s ease-in-out infinite alternate;
+}
+
+.bear-avatar {
+    font-size: 3.5rem;
+}
+
+/* အထက်အောက် လွင့်မြောနေမည့် Animation */
+@keyframes bearFloat {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ဘယ်ညာ ယိမ်းနွဲ့လှုပ်ခါနေမည့် Animation */
+@keyframes bearWiggle {
+    0% { transform: rotate(-5deg); }
+    100% { transform: rotate(5deg); }
+}
+
+.cover-content h1 {
+    font-family: 'Courier Prime', monospace;
+    font-size: 1.8rem;
+    color: #2b2b2b;
+    margin-bottom: 5px;
+}
+
+.girl-name {
+    color: #a94460; /* 💡 ပုံထဲကလို ခရမ်းစပ်စပ် ပန်းရင့်ရောင် စာသား */
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.click-hint {
+    font-size: 0.85rem;
+    color: #7a7a7a;
+    margin-bottom: 20px;
+}
+
+/* Open Next!! ခလုတ်လေး */
+.open-btn {
+    border-radius: 25px;
+    border: none;
+    background-color: #c06c84; /* 💡 ပုံထဲကအတိုင်း Rose Pink ခလုတ်အရောင် */
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 12px 40px;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(192, 108, 132, 0.3);
+    transition: all 0.3s ease;
+}
+ .open-btn:hover {
+    background-color: #6c5b7b; /* ကာဆာတင်ရင် ပိုမိုက်တဲ့ ခရမ်းရောင်ပြောင်းမယ် */
+    transform: translateY(-2px);
+    box-shadow: 0 12px 20px rgba(192, 108, 132, 0.4);
+}
+
+/* ----------------------------------------------------
+   💡 CLICK ANIMATION TRIGGER (ခလုတ်နှိပ်လျှင် ပွင့်ထွက်မည့်စနစ်)
+   ---------------------------------------------------- */
+.surprise-container.box-open .box-cover {
+    transform: translateX(100%); /* ညာဘက်ကို လျှောကနဲ ပွင့်သွားမယ် */
+}
+
+/* Mobile Compatibility */
+@media (max-width: 768px) {
+    .surprise-container {
+        flex-direction: column;
+        height: auto;
+    }
+    .photo-side, .letter-side {
+        width: 100%;
+        height: 320px;
+    }
+    .surprise-container.box-open .box-cover {
+        transform: translateY(-100%); /* ဖုန်းမှာဆို အပေါ်ကို လျှောပွင့်မယ် */
+    }
+}

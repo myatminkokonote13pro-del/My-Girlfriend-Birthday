@@ -1,0 +1,75 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Girl 🎂❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Surprise Box Container -->
+    <div class="surprise-container" id="boxContainer">
+        
+        <!-- 🌸 ဘယ်ဘက်အခြမ်း - ကောင်မလေးရဲ့ ဓာတ်ပုံ ပေါ်မယ့်နေရာ -->
+        <div class="photo-side">
+            <!-- 💡 မင်းကောင်မလေးရဲ့ ပုံ Link သို့မဟုတ် ဖိုင်အမည်ကို src မှာ ထည့်ပါ -->
+            <img src="makhinzarlinn.jpg" alt="Birthday Girl" class="girl-img">
+        </div>
+
+        <!-- 🌸 ညာဘက်အခြမ်း - မွေးနေ့ဆုတောင်းစာသား ထည့်မယ့်နေရာ -->
+        <div class="letter-side">
+            <div class="letter-content">
+                <h2>Happy Birthday, My Love! 🎂✨</h2>
+                <p class="sweet-text">
+                    "Wishing the happiest birthday to the most beautiful girl in the world. 
+                    Thank you for bringing so much love and joy into my life. May all your dreams come true, and I promise to be by your side always."
+                </p>
+                
+                <div class="love-footer">
+                    <span>With all my love,</span>
+                    <h3>Myat Min Ko Ko 💖</h3> <!-- 💡 မင်းနာမည် ပြောင်းရေးပါ -->
+                </div>
+                
+                <button class="close-btn" id="closeBoxBtn">Close Box ✖</button>
+            </div>
+        </div>
+
+        <!-- 🌸 အပေါ်က ဖုံးထားမည့် PASTEL PINK COVER (ပထမဆုံး မြင်ရမယ့် စာမျက်နှာ) -->
+        <div class="box-cover" id="coverPanel">
+            <div class="cover-content">
+                
+                <!-- 💡 လှုပ်လှုပ်ရွရွ ဖြစ်နေမည့် ချစ်စရာ ကာတွန်းရုပ်ပုံစံ (CSS Animation ပါပြီး) -->
+                <div class="animated-bear">
+                    <div class="bear-avatar">🐻‍❄️💝</div>
+                </div>
+
+                <h1>Happy Birthday</h1>
+                <h2 class="girl-name">My Princess ✨</h2> <!-- 💡 ကောင်မလေး နာမည် ပြောင်းရေးပါ -->
+                
+                <p class="click-hint">Click the open button!! (っ•𐃷•)っ💖</p>
+                
+                <!-- ဖွင့်မည့် ခလုတ် -->
+                <button class="open-btn" id="openBoxBtn">Open Next!! 🎵~🎶</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JavaScript - လျှောကနဲ ပွင့်အောင် ထိန်းပေးမည့်အပိုင်း -->
+    <script>
+        const boxContainer = document.getElementById('boxContainer');
+        const openBoxBtn = document.getElementById('openBoxBtn');
+        const closeBoxBtn = document.getElementById('closeBoxBtn');
+
+        openBoxBtn.addEventListener('click', () => {
+            boxContainer.classList.add("box-open");
+        });
+
+        closeBoxBtn.addEventListener('click', () => {
+            boxContainer.classList.remove("box-open");
+        });
+    </script>
+
+</body>
+</html>
